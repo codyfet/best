@@ -1,0 +1,15 @@
+{
+  "year": 2026,
+  "items": [
+    { "type": "movie", "imdbId": "tt37287335", "ruTitle": "Обсессия" },
+    { "type": "movie", "imdbId": "tt2911666", "ruTitle": "Джон Уик" },
+    { "type": "movie", "imdbId": "tt0232500", "ruTitle": "Форсаж" },
+    { "type": "movie", "imdbId": "tt16311594", "ruTitle": "F1:Movie" },
+    { "type": "movie", "imdbId": "tt31195136", "ruTitle": "Нормал" },
+    { "type": "movie", "imdbId": "tt31184028", "ruTitle": "Одно целое" },
+    { "type": "movie", "imdbId": "tt0083004", "ruTitle": "Родня" },
+    { "type": "movie", "imdbId": "tt1016150", "ruTitle": "На западном фронте без перемен" },
+    { "type": "movie", "imdbId": "tt35538033", "ruTitle": "Обитель зла" },
+    { "type": "movie", "imdbId": "tt1160419", "ruTitle": "Дюна" }
+  ]
+}

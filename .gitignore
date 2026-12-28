@@ -1,0 +1,5 @@
+scripts/omdb-key.mjs
+.deploy_key/
+.gigacode/
+node_modules/
+.DS_Store
