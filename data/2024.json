@@ -1,0 +1,83 @@
+{
+  "year": 2024,
+  "items": [
+    {
+      "type": "movie",
+      "imdbId": "tt12037194",
+      "ruTitle": "Фуриоза"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt4226388",
+      "ruTitle": "Виктория"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt2416822",
+      "ruTitle": "Дочь"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt28607951",
+      "ruTitle": "Анора"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt2594950",
+      "ruTitle": "Майор"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt17526714",
+      "ruTitle": "Субстанция"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt15398776",
+      "ruTitle": "Оппенгеймер"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt15237914",
+      "ruTitle": "Солнцепёк"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt3829920",
+      "ruTitle": "Дело храбрых"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt15140278",
+      "ruTitle": "Великая ирония"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Cyberpunk 2077",
+      "ruTitle": "Cyberpunk 2077",
+      "completed": true
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Disco Elysium",
+      "ruTitle": "Disco Elysium",
+      "completed": true
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Balatro",
+      "ruTitle": "Balatro",
+      "completed": true
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Wreckfest",
+      "ruTitle": "Wreckfest"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Rogue Legacy",
+      "ruTitle": "Rogue Legacy"
+    }
+  ]
+}

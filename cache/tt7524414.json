@@ -1,0 +1,40 @@
+{
+  "Title": "Beats",
+  "Year": "2020",
+  "Rated": "Not Rated",
+  "Released": "26 Jun 2020",
+  "Runtime": "101 min",
+  "Genre": "Comedy, Crime, Drama",
+  "Director": "Brian Welsh",
+  "Writer": "Kieran Hurley, Brian Welsh",
+  "Actors": "Cristian Ortega, Lorn Macdonald, Laura Fraser",
+  "Plot": "Two teenage boys in Scotland in 1994, best friends with no control over their lives, risk everything to attend an illegal rave, hoping for the best night of their boring lives.",
+  "Language": "English",
+  "Country": "United Kingdom",
+  "Awards": "5 wins & 11 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYjljMTdhM2QtMTJjYS00ZmJlLWIyMDYtMjVmYzQ0MzBlNjQyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "97%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "74/100"
+    }
+  ],
+  "Metascore": "74",
+  "imdbRating": "7.1",
+  "imdbVotes": "5,177",
+  "imdbID": "tt7524414",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "N/A",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

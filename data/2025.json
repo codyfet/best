@@ -1,0 +1,102 @@
+{
+  "year": 2025,
+  "items": [
+    {
+      "type": "movie",
+      "imdbId": "tt15791034",
+      "ruTitle": "Варвар"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt17677178",
+      "ruTitle": "Кто их пригласил?"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt0091064",
+      "ruTitle": "Муха"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt15353964",
+      "ruTitle": "Близкий человек"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt0844479",
+      "ruTitle": "Собиратель душ"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt13322726",
+      "ruTitle": "Капитан Волконогов бежал"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt2400463",
+      "ruTitle": "Приглашение"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt7524414",
+      "ruTitle": "Beats"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt2359024",
+      "ruTitle": "Катастрофа"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt4062536",
+      "ruTitle": "Зеленая комната"
+    },
+    {
+      "type": "movie",
+      "imdbId": "tt31193180",
+      "ruTitle": "Грешники"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "RoboCop: Rogue City",
+      "ruTitle": "RoboCop: Rogue City",
+      "completed": true
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Alan Wake",
+      "ruTitle": "Alan Wake",
+      "completed": true
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Hot Wheels Unleashed",
+      "ruTitle": "Hot Wheels Unleashed"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Astro Bot",
+      "ruTitle": "Astro Bot"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Enter the Gungeon",
+      "ruTitle": "Enter the Gungeon"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Cuphead",
+      "ruTitle": "Cuphead"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Five Nights at Freddy's: Security Breach",
+      "ruTitle": "Five Nights at Freddy's: Security Breach"
+    },
+    {
+      "type": "game",
+      "wikiTitle": "Lego Horizon Adventures",
+      "ruTitle": "Lego Horizon Adventures"
+    }
+  ]
+}

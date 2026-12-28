@@ -1,0 +1,40 @@
+{
+  "Title": "The Invitation",
+  "Year": "2016",
+  "Rated": "Not Rated",
+  "Released": "08 Apr 2016",
+  "Runtime": "100 min",
+  "Genre": "Drama, Horror, Mystery",
+  "Director": "Karyn Kusama",
+  "Writer": "Phil Hay, Matt Manfredi",
+  "Actors": "Logan Marshall-Green, Emayatzy Corinealdi, Michiel Huisman",
+  "Plot": "When a man accepts an invitation to a dinner party hosted by his ex-wife, the unsettling past reopens old wounds and creates new tensions.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "4 wins & 15 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTkzODMwNDkzOF5BMl5BanBnXkFtZTgwNDA4NzA1ODE@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "90%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "74/100"
+    }
+  ],
+  "Metascore": "74",
+  "imdbRating": "6.6",
+  "imdbVotes": "131,693",
+  "imdbID": "tt2400463",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$231,737",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

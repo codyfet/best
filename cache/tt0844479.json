@@ -1,0 +1,40 @@
+{
+  "Title": "The Collector",
+  "Year": "2009",
+  "Rated": "R",
+  "Released": "31 Jul 2009",
+  "Runtime": "90 min",
+  "Genre": "Horror, Thriller",
+  "Director": "Marcus Dunstan",
+  "Writer": "Patrick Melton, Marcus Dunstan",
+  "Actors": "Josh Stewart, Andrea Roth, Juan Fernández",
+  "Plot": "Desperate to repay his debt to his ex-wife, an ex-con plots a heist at his new employer's country home, unaware that a second criminal has also targeted the property, and rigged it with a series of deadly traps.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "N/A",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTQ4NTU3OTE3OF5BMl5BanBnXkFtZTcwNTkxMjA3Mg@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "31%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "29/100"
+    }
+  ],
+  "Metascore": "29",
+  "imdbRating": "6.3",
+  "imdbVotes": "80,823",
+  "imdbID": "tt0844479",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$7,712,114",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}
