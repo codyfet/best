@@ -1,0 +1,36 @@
+{
+  "Title": "Madame Bovary",
+  "Year": "1991",
+  "Rated": "PG-13",
+  "Released": "25 Dec 1991",
+  "Runtime": "143 min",
+  "Genre": "Drama, Romance",
+  "Director": "Claude Chabrol",
+  "Writer": "Gustave Flaubert, Claude Chabrol",
+  "Actors": "Isabelle Huppert, Jean-François Balmer, Christophe Malavoy",
+  "Plot": "In nineteenth-century France, the romantic daughter of a country squire marries a dull country doctor. To escape boredom, she throws herself into love affairs with a suave local landowner and a law student, and runs up ruinous debts.",
+  "Language": "French, Latin",
+  "Country": "France",
+  "Awards": "Nominated for 1 Oscar. 1 win & 5 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYzQxYjQ1ZjQtNWYzNi00OTMzLTkyZmYtYzJhYTdmNGFlODk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "63%"
+    }
+  ],
+  "Metascore": "N/A",
+  "imdbRating": "6.6",
+  "imdbVotes": "5,010",
+  "imdbID": "tt0102368",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$1,942,423",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

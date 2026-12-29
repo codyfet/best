@@ -1,0 +1,40 @@
+{
+  "Title": "Rear Window",
+  "Year": "1954",
+  "Rated": "PG",
+  "Released": "01 Sep 1954",
+  "Runtime": "112 min",
+  "Genre": "Drama, Mystery, Thriller",
+  "Director": "Alfred Hitchcock",
+  "Writer": "John Michael Hayes, Cornell Woolrich",
+  "Actors": "James Stewart, Grace Kelly, Wendell Corey",
+  "Plot": "A bored photographer recovering from a broken leg passes the time by watching his neighbors and begins to suspect one of them of murder.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Nominated for 4 Oscars. 7 wins & 14 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BODZhOWI1ODgtMzdiOS00YjNkLTgwOGUtYmIyZDg5ZmQwMzQ1XkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "99%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "100/100"
+    }
+  ],
+  "Metascore": "100",
+  "imdbRating": "8.4",
+  "imdbVotes": "575,088",
+  "imdbID": "tt0047396",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$37,622,343",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

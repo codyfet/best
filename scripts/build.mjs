@@ -266,7 +266,7 @@ for (const file of readdirSync(DATA_DIR).filter((f) => f.endsWith('.json')).sort
     }
   }
 
-  years.push({ year: yearData.year, items });
+  years.push({ year: yearData.year, items, notes: yearData.notes ?? null });
 }
 
 years.sort((a, b) => b.year - a.year);

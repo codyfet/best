@@ -1,0 +1,40 @@
+{
+  "Title": "Ghost",
+  "Year": "1990",
+  "Rated": "PG-13",
+  "Released": "13 Jul 1990",
+  "Runtime": "126 min",
+  "Genre": "Drama, Fantasy, Romance",
+  "Director": "Jerry Zucker",
+  "Writer": "Bruce Joel Rubin",
+  "Actors": "Patrick Swayze, Demi Moore, Whoopi Goldberg",
+  "Plot": "A slain Manhattan banker reaches out to his lover with a psychic's help.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Won 2 Oscars. 18 wins & 24 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZjkwOWM2MWMtMWE1YS00MTBlLTg1ODctYTI3M2I0NGIxMGYyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "74%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "52/100"
+    }
+  ],
+  "Metascore": "52",
+  "imdbRating": "7.1",
+  "imdbVotes": "259,920",
+  "imdbID": "tt0099653",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$217,631,306",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

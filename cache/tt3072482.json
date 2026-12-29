@@ -1,0 +1,40 @@
+{
+  "Title": "Hardcore Henry",
+  "Year": "2016",
+  "Rated": "R",
+  "Released": "08 Apr 2016",
+  "Runtime": "96 min",
+  "Genre": "Action, Adventure, Sci-Fi",
+  "Director": "Ilya Naishuller",
+  "Writer": "Ilya Naishuller, Will Stewart",
+  "Actors": "Sharlto Copley, Tim Roth, Haley Bennett",
+  "Plot": "Henry is resurrected from death with no memory, and he must save his wife from a telekinetic warlord with a plan to bio-engineer soldiers.",
+  "Language": "English, Russian",
+  "Country": "Russia, United States, China",
+  "Awards": "1 win & 1 nomination total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNjIzNTcwMDc3Nl5BMl5BanBnXkFtZTgwNzU5NTY5NzE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.7/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "52%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "51/100"
+    }
+  ],
+  "Metascore": "51",
+  "imdbRating": "6.7",
+  "imdbVotes": "110,023",
+  "imdbID": "tt3072482",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$9,252,038",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

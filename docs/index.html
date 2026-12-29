@@ -4,13 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Итоги года — список лучшего</title>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
   <header class="header">
     <div class="header-inner">
       <h1 class="logo">Итоги года</h1>
-      <nav class="year-nav" id="year-nav" aria-label="Выбор года"></nav>
+      <div class="year-nav-row">
+        <button type="button" class="year-scroll" id="year-prev" aria-label="Прокрутить годы назад">‹</button>
+        <nav class="year-nav" id="year-nav" aria-label="Выбор года"></nav>
+        <button type="button" class="year-scroll" id="year-next" aria-label="Прокрутить годы вперёд">›</button>
+      </div>
     </div>
   </header>
 
@@ -24,6 +28,6 @@
     <p>Данные и постеры: <a href="https://www.omdbapi.com" rel="noopener">OMDb API</a>, <a href="https://www.wikipedia.org" rel="noopener">Wikipedia</a></p>
   </footer>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

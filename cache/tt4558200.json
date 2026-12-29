@@ -1,0 +1,40 @@
+{
+  "Title": "Crown Vic",
+  "Year": "2019",
+  "Rated": "R",
+  "Released": "15 Dec 2019",
+  "Runtime": "110 min",
+  "Genre": "Crime, Drama",
+  "Director": "Joel Souza",
+  "Writer": "Joel Souza",
+  "Actors": "Thomas Jane, Luke Kleintank, Josh Hopkins",
+  "Plot": "Follows one memorable night in the life of LAPD officer Ray Mandel as he hunts two cop killers on the loose.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "N/A",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMzNhYzY3MzQtODYwZS00OWU5LTliYWMtZDMzMDI1MWJkMGYyXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "62%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "47/100"
+    }
+  ],
+  "Metascore": "47",
+  "imdbRating": "6.5",
+  "imdbVotes": "8,704",
+  "imdbID": "tt4558200",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$3,868",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

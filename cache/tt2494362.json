@@ -1,0 +1,40 @@
+{
+  "Title": "Bone Tomahawk",
+  "Year": "2016",
+  "Rated": "Not Rated",
+  "Released": "19 Feb 2016",
+  "Runtime": "132 min",
+  "Genre": "Drama, Horror, Western",
+  "Director": "S. Craig Zahler",
+  "Writer": "S. Craig Zahler",
+  "Actors": "Kurt Russell, Patrick Wilson, Matthew Fox",
+  "Plot": "In the Old West, a small-town sheriff and his rag-tag posse set out to rescue several townspeople from a brutal cave-dwelling, cannibalistic Indian tribe.",
+  "Language": "English",
+  "Country": "United States, United Kingdom",
+  "Awards": "9 wins & 20 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMzQ0MzE4OTUzMF5BMl5BanBnXkFtZTgwODAyNzI3NjE@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "91%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "72/100"
+    }
+  ],
+  "Metascore": "72",
+  "imdbRating": "7.1",
+  "imdbVotes": "142,773",
+  "imdbID": "tt2494362",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "N/A",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

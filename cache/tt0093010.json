@@ -1,0 +1,40 @@
+{
+  "Title": "Fatal Attraction",
+  "Year": "1987",
+  "Rated": "R",
+  "Released": "18 Sep 1987",
+  "Runtime": "119 min",
+  "Genre": "Drama, Thriller",
+  "Director": "Adrian Lyne",
+  "Writer": "James Dearden",
+  "Actors": "Michael Douglas, Glenn Close, Anne Archer",
+  "Plot": "A married man's one-night stand comes back to haunt him when that lover begins to stalk him and his family.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Nominated for 6 Oscars. 10 wins & 25 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTYxY2MxZGUtYWMwYi00YTI4LWE5MTItZjRiZDIzNzdhNWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "75%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "67/100"
+    }
+  ],
+  "Metascore": "67",
+  "imdbRating": "6.9",
+  "imdbVotes": "113,210",
+  "imdbID": "tt0093010",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$156,645,693",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

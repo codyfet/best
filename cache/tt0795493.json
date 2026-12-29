@@ -1,0 +1,40 @@
+{
+  "Title": "Cassandra's Dream",
+  "Year": "2008",
+  "Rated": "PG-13",
+  "Released": "18 Jan 2008",
+  "Runtime": "108 min",
+  "Genre": "Crime, Drama, Romance",
+  "Director": "Woody Allen",
+  "Writer": "Woody Allen",
+  "Actors": "Colin Farrell, Ewan McGregor, Hayley Atwell",
+  "Plot": "London brothers Terry and Ian Blaine have serious financial woes. When their wealthy uncle Howard Swann proposes that they turn to crime to solve their problems, things go badly and the two become enemies in Woody Allen's dark tale.",
+  "Language": "English",
+  "Country": "United Kingdom, France, United States",
+  "Awards": "N/A",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZDE4ZTMyODItOGFlYi00ZDQwLTgwN2UtNDI1ZmZhNWY4NGJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "46%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "49/100"
+    }
+  ],
+  "Metascore": "49",
+  "imdbRating": "6.6",
+  "imdbVotes": "55,668",
+  "imdbID": "tt0795493",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$973,018",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

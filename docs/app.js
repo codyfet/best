@@ -12,7 +12,22 @@ let currentYear = null;
 let currentType = null;
 
 const yearNav = document.getElementById('year-nav');
+const yearNavRow = yearNav.parentElement;
+const yearPrev = document.getElementById('year-prev');
+const yearNext = document.getElementById('year-next');
 const content = document.getElementById('content');
+
+function updateYearArrows() {
+  const max = yearNav.scrollWidth - yearNav.clientWidth;
+  yearPrev.disabled = yearNav.scrollLeft <= 1;
+  yearNext.disabled = yearNav.scrollLeft >= max - 1;
+  yearNavRow.classList.toggle('no-scroll', max <= 1);
+}
+
+yearPrev.addEventListener('click', () => yearNav.scrollBy({ left: -260, behavior: 'smooth' }));
+yearNext.addEventListener('click', () => yearNav.scrollBy({ left: 260, behavior: 'smooth' }));
+yearNav.addEventListener('scroll', updateYearArrows);
+window.addEventListener('resize', updateYearArrows);
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -33,6 +48,7 @@ function renderYearNav() {
     });
     yearNav.appendChild(btn);
   }
+  updateYearArrows();
 }
 
 function itemCard(item, index) {
@@ -188,7 +204,8 @@ function renderYear() {
     byType.get(item.type).push(item);
   }
 
-  const types = [...byType.keys()].sort(
+  const noteTypes = Object.keys(yearData.notes ?? {});
+  const types = [...new Set([...byType.keys(), ...noteTypes])].sort(
     (a, b) => CATEGORY_ORDER.indexOf(a) - CATEGORY_ORDER.indexOf(b)
   );
 
@@ -213,27 +230,32 @@ function renderYear() {
   }
   content.appendChild(nav);
 
-  const list = el('div', 'list');
-  byType.get(currentType).forEach((item, i) => {
-    const card = itemCard(item, i);
-    card.classList.add('card-clickable');
-    card.setAttribute('role', 'button');
-    card.setAttribute('tabindex', '0');
-    card.addEventListener('click', () => openModal(item, i));
-    card.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        openModal(item, i);
-      }
+  const items = byType.get(currentType) ?? [];
+  if (items.length) {
+    const list = el('div', 'list');
+    items.forEach((item, i) => {
+      const card = itemCard(item, i);
+      card.classList.add('card-clickable');
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.addEventListener('click', () => openModal(item, i));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openModal(item, i);
+        }
+      });
+      list.appendChild(card);
     });
-    list.appendChild(card);
-  });
-  content.appendChild(list);
+    content.appendChild(list);
+  } else {
+    content.appendChild(el('p', 'category-placeholder', yearData.notes?.[currentType] ?? 'Список пуст.'));
+  }
 }
 
 async function init() {
   try {
-    const res = await fetch('data.json');
+    const res = await fetch(`data.json?t=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     allYears = await res.json();
 

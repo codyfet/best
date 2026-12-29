@@ -1,0 +1,40 @@
+{
+  "Title": "Following",
+  "Year": "1999",
+  "Rated": "R",
+  "Released": "05 Nov 1999",
+  "Runtime": "70 min",
+  "Genre": "Crime, Mystery, Thriller",
+  "Director": "Christopher Nolan",
+  "Writer": "Christopher Nolan",
+  "Actors": "Jeremy Theobald, Alex Haw, Lucy Russell",
+  "Plot": "A young writer who follows strangers for material meets a thief who takes him under his wing.",
+  "Language": "English",
+  "Country": "United Kingdom, United States",
+  "Awards": "5 wins & 4 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYTQxYzIwMTAtYjZlNi00YzkwLWI4ZGYtNzNlZjU3N2MyNzI4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "87%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "60/100"
+    }
+  ],
+  "Metascore": "60",
+  "imdbRating": "7.4",
+  "imdbVotes": "114,799",
+  "imdbID": "tt0154506",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$48,482",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

@@ -1,0 +1,40 @@
+{
+  "Title": "Chinatown",
+  "Year": "1974",
+  "Rated": "R",
+  "Released": "20 Jun 1974",
+  "Runtime": "130 min",
+  "Genre": "Drama, Mystery, Thriller",
+  "Director": "Roman Polanski",
+  "Writer": "Robert Towne, Roman Polanski",
+  "Actors": "Jack Nicholson, Faye Dunaway, John Huston",
+  "Plot": "A private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder.",
+  "Language": "English, Cantonese, Spanish",
+  "Country": "United States",
+  "Awards": "Won 1 Oscar. 21 wins & 24 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNmRmZTE0NmUtZjhiZi00MzQ3LTk3ZjctN2Q3ODYzY2U3MDk3XkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "98%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "92/100"
+    }
+  ],
+  "Metascore": "92",
+  "imdbRating": "8.1",
+  "imdbVotes": "380,879",
+  "imdbID": "tt0071315",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$29,200,000",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

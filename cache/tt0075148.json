@@ -1,0 +1,40 @@
+{
+  "Title": "Rocky",
+  "Year": "1976",
+  "Rated": "PG",
+  "Released": "03 Dec 1976",
+  "Runtime": "120 min",
+  "Genre": "Drama, Sport",
+  "Director": "John G. Avildsen",
+  "Writer": "Sylvester Stallone",
+  "Actors": "Sylvester Stallone, Talia Shire, Burt Young",
+  "Plot": "A small-time Philadelphia boxer gets a supremely rare chance to fight the world heavyweight champion in a bout in which he strives to go the distance for his self-respect.",
+  "Language": "English, Spanish, Italian",
+  "Country": "United States",
+  "Awards": "Won 3 Oscars. 23 wins & 23 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZDEyY2M2MGMtYjg5OC00ZWFjLWFkZDQtNmQzZTdiYmYzZTBkXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "95%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "70/100"
+    }
+  ],
+  "Metascore": "70",
+  "imdbRating": "8.1",
+  "imdbVotes": "703,457",
+  "imdbID": "tt0075148",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$117,235,147",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}
