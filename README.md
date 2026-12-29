@@ -34,23 +34,6 @@ docs/      сам сайт — публикуется на GitHub Pages
 scripts/   сборка и инструменты наполнения данных (Node.js)
 ```
 
-## Локальный запуск
-
-```bash
-python3 -m http.server 8123 --directory docs
-```
-
-Открыть <http://localhost:8123/>. После правок в `data/` пересобрать данные:
-
-```bash
-node scripts/build.mjs
-```
-
-## Благодарности
-
-- [OMDb API](https://www.omdbapi.com) — данные о фильмах;
-- [Википедия](https://www.wikipedia.org) и [Wikidata](https://www.wikidata.org) — обложки и описания.
-
 ---
 
 ### ▶ [codyfet.github.io/best](https://codyfet.github.io/best/)
