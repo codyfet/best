@@ -10,8 +10,8 @@ const CATEGORY_ORDER = ['movie', 'series', 'game', 'book-fiction', 'book-nonfict
 const BASE_TYPES = ['movie', 'series', 'game'];
 
 function seasonLabel(item) {
-  if (!item.seasons) return null;
-  return /\d\s*[-–,]\s*\d/.test(item.seasons) ? `Сезоны ${item.seasons}` : `Сезон ${item.seasons}`;
+  if (!item.seasons) return '';
+  return /\d\s*[-–,]\s*\d/.test(item.seasons) ? ` (сезоны ${item.seasons})` : ` (сезон ${item.seasons})`;
 }
 
 let allYears = [];
@@ -76,7 +76,7 @@ function itemCard(item, index) {
   }
 
   const body = el('div', 'card-body');
-  body.appendChild(el('h3', 'card-title', item.ruTitle || item.title));
+  body.appendChild(el('h3', 'card-title', `${item.ruTitle || item.title}${seasonLabel(item)}`));
   if (item.ruTitle && item.title !== item.ruTitle) {
     body.appendChild(el('div', 'card-title-orig', item.title));
   }
@@ -84,8 +84,6 @@ function itemCard(item, index) {
   const meta = [item.year, isGame ? null : item.runtime].filter((v) => v && v !== 'N/A').join(' · ');
   if (meta) body.appendChild(el('div', 'card-meta', meta));
   if (item.genre) body.appendChild(el('div', 'card-meta', item.genre));
-  const seasonLine = seasonLabel(item);
-  if (seasonLine) body.appendChild(el('div', 'card-meta', seasonLine));
   if (isGame) {
     if (item.developer) {
       body.appendChild(el('div', 'card-meta', `Разработчик: ${item.developer}`));
@@ -139,7 +137,7 @@ function openModal(item, index) {
 
   const body = el('div', 'modal-body');
   body.appendChild(el('div', `modal-rank rank-${rank}`, `Место ${rank}`));
-  body.appendChild(el('h2', 'modal-title', item.ruTitle || item.title));
+  body.appendChild(el('h2', 'modal-title', `${item.ruTitle || item.title}${seasonLabel(item)}`));
   if (item.ruTitle && item.title !== item.ruTitle) {
     body.appendChild(el('div', 'modal-orig', item.title));
   }
@@ -147,8 +145,6 @@ function openModal(item, index) {
   const yearMeta = [item.year, isGame ? null : item.runtime].filter((v) => v && v !== 'N/A').join(' · ');
   if (yearMeta) body.appendChild(el('div', 'modal-meta', yearMeta));
   if (item.genre) body.appendChild(el('div', 'modal-meta', item.genre));
-  const seasonLine = seasonLabel(item);
-  if (seasonLine) body.appendChild(el('div', 'modal-meta', seasonLine));
   if (isGame) {
     if (item.developer) {
       body.appendChild(el('div', 'modal-meta', `Разработчик: ${item.developer}`));
