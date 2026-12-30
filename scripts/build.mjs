@@ -225,6 +225,27 @@ for (const file of readdirSync(DATA_DIR).filter((f) => f.endsWith('.json')).sort
 
   for (const item of yearData.items) {
     if (item.type === 'movie' || item.type === 'series') {
+      if (!item.imdbId) {
+        items.push({
+          type: item.type,
+          imdbId: null,
+          seasons: item.seasons ?? null,
+          ruTitle: item.ruTitle,
+          ruPlot: item.ruPlot,
+          title: item.ruTitle,
+          year: item.year ?? null,
+          runtime: null,
+          genre: item.genre ?? null,
+          director: item.director ?? null,
+          actors: null,
+          imdbRating: null,
+          imdbVotes: null,
+          plot: null,
+          poster: null,
+        });
+        console.log(`OK ${item.type === 'series' ? 'сериал' : 'фильм'} (без imdbId) ${item.ruTitle}`);
+        continue;
+      }
       const d = await fetchOmdb(item.imdbId);
       const poster = await fetchPoster(item.imdbId, d.Poster);
       items.push({

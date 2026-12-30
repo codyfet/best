@@ -1,0 +1,33 @@
+{
+  "Title": "Moby Dick",
+  "Year": "1998",
+  "Rated": "Not Rated",
+  "Released": "15 Mar 1998",
+  "Runtime": "1 min",
+  "Genre": "Adventure, Drama, Thriller",
+  "Director": "N/A",
+  "Writer": "N/A",
+  "Actors": "Henry Thomas, Patrick Stewart, Hugh Keays-Byrne",
+  "Plot": "The sole survivor of a lost whaling ship relates the tale of his Captain's self-destructive obsession to hunt the white whale, Moby Dick.",
+  "Language": "English, Maori",
+  "Country": "United Kingdom, Australia, United States",
+  "Awards": "Nominated for 5 Primetime Emmys. 5 wins & 14 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMmI5NDNhMDctYjc5Ni00YWU3LThjNTctYzZkNGViYmRlN2YwXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "86%"
+    }
+  ],
+  "Metascore": "N/A",
+  "imdbRating": "6.4",
+  "imdbVotes": "4,242",
+  "imdbID": "tt0120756",
+  "Type": "series",
+  "totalSeasons": "1",
+  "Response": "True"
+}
