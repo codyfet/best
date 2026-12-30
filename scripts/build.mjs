@@ -230,6 +230,7 @@ for (const file of readdirSync(DATA_DIR).filter((f) => f.endsWith('.json')).sort
       items.push({
         type: item.type,
         imdbId: item.imdbId,
+        seasons: item.seasons ?? null,
         ruTitle: item.ruTitle,
         ruPlot: item.ruPlot,
         title: d.Title,

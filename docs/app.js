@@ -9,6 +9,11 @@ const CATEGORY_TITLES = {
 const CATEGORY_ORDER = ['movie', 'series', 'game', 'book-fiction', 'book-nonfiction'];
 const BASE_TYPES = ['movie', 'series', 'game'];
 
+function seasonLabel(item) {
+  if (!item.seasons) return null;
+  return /\d\s*[-–,]\s*\d/.test(item.seasons) ? `Сезоны ${item.seasons}` : `Сезон ${item.seasons}`;
+}
+
 let allYears = [];
 let currentYear = null;
 let currentType = null;
@@ -76,9 +81,11 @@ function itemCard(item, index) {
     body.appendChild(el('div', 'card-title-orig', item.title));
   }
 
-  const meta = [item.year, isGame ? null : item.runtime].filter(Boolean).join(' · ');
+  const meta = [item.year, isGame ? null : item.runtime].filter((v) => v && v !== 'N/A').join(' · ');
   if (meta) body.appendChild(el('div', 'card-meta', meta));
   if (item.genre) body.appendChild(el('div', 'card-meta', item.genre));
+  const seasonLine = seasonLabel(item);
+  if (seasonLine) body.appendChild(el('div', 'card-meta', seasonLine));
   if (isGame) {
     if (item.developer) {
       body.appendChild(el('div', 'card-meta', `Разработчик: ${item.developer}`));
@@ -137,9 +144,11 @@ function openModal(item, index) {
     body.appendChild(el('div', 'modal-orig', item.title));
   }
 
-  const yearMeta = [item.year, isGame ? null : item.runtime].filter(Boolean).join(' · ');
+  const yearMeta = [item.year, isGame ? null : item.runtime].filter((v) => v && v !== 'N/A').join(' · ');
   if (yearMeta) body.appendChild(el('div', 'modal-meta', yearMeta));
   if (item.genre) body.appendChild(el('div', 'modal-meta', item.genre));
+  const seasonLine = seasonLabel(item);
+  if (seasonLine) body.appendChild(el('div', 'modal-meta', seasonLine));
   if (isGame) {
     if (item.developer) {
       body.appendChild(el('div', 'modal-meta', `Разработчик: ${item.developer}`));
