@@ -1,0 +1,29 @@
+{
+  "Title": "Chernobyl",
+  "Year": "2019",
+  "Rated": "TV-MA",
+  "Released": "06 May 2019",
+  "Runtime": "330 min",
+  "Genre": "Drama, History, Thriller",
+  "Director": "N/A",
+  "Writer": "Craig Mazin",
+  "Actors": "Jared Harris, Jessie Buckley, Stellan Skarsgård",
+  "Plot": "In April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months.",
+  "Language": "English, Russian, Ukrainian",
+  "Country": "United States, United Kingdom",
+  "Awards": "Won 10 Primetime Emmys. 87 wins & 60 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNzU0OTI4YTQtNGQ1ZS00ZjA4LTg3MTMtZjkyZWNjN2RiZDJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "9.3/10"
+    }
+  ],
+  "Metascore": "N/A",
+  "imdbRating": "9.3",
+  "imdbVotes": "1,069,369",
+  "imdbID": "tt7366338",
+  "Type": "series",
+  "totalSeasons": "1",
+  "Response": "True"
+}
