@@ -224,11 +224,11 @@ for (const file of readdirSync(DATA_DIR).filter((f) => f.endsWith('.json')).sort
   const items = [];
 
   for (const item of yearData.items) {
-    if (item.type === 'movie') {
+    if (item.type === 'movie' || item.type === 'series') {
       const d = await fetchOmdb(item.imdbId);
       const poster = await fetchPoster(item.imdbId, d.Poster);
       items.push({
-        type: 'movie',
+        type: item.type,
         imdbId: item.imdbId,
         ruTitle: item.ruTitle,
         ruPlot: item.ruPlot,
@@ -243,7 +243,7 @@ for (const file of readdirSync(DATA_DIR).filter((f) => f.endsWith('.json')).sort
         plot: d.Plot,
         poster,
       });
-      console.log(`OK фильм ${item.imdbId} — ${d.Title} (${d.Year})`);
+      console.log(`OK ${item.type === 'series' ? 'сериал' : 'фильм'} ${item.imdbId} — ${d.Title} (${d.Year})`);
     } else if (item.type === 'game') {
       const slug = slugify(item.wikiTitle);
       const g = await fetchGame(item);

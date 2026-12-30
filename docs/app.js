@@ -1,11 +1,13 @@
 const CATEGORY_TITLES = {
   movie: 'Фильмы',
+  series: 'Сериалы',
   game: 'Игры',
   'book-fiction': 'Художественные книги',
   'book-nonfiction': 'Нонфикшн',
 };
 
-const CATEGORY_ORDER = ['movie', 'game', 'book-fiction', 'book-nonfiction'];
+const CATEGORY_ORDER = ['movie', 'series', 'game', 'book-fiction', 'book-nonfiction'];
+const BASE_TYPES = ['movie', 'series', 'game'];
 
 let allYears = [];
 let currentYear = null;
@@ -205,7 +207,7 @@ function renderYear() {
   }
 
   const noteTypes = Object.keys(yearData.notes ?? {});
-  const types = [...new Set([...byType.keys(), ...noteTypes])].sort(
+  const types = [...new Set([...BASE_TYPES, ...byType.keys(), ...noteTypes])].sort(
     (a, b) => CATEGORY_ORDER.indexOf(a) - CATEGORY_ORDER.indexOf(b)
   );
 
@@ -249,7 +251,7 @@ function renderYear() {
     });
     content.appendChild(list);
   } else {
-    content.appendChild(el('p', 'category-placeholder', yearData.notes?.[currentType] ?? 'Список пуст.'));
+    content.appendChild(el('p', 'category-placeholder', yearData.notes?.[currentType] ?? 'Данные будут добавлены позже'));
   }
 }
 
