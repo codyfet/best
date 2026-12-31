@@ -9,6 +9,8 @@ const CATEGORY_TITLES = {
 const CATEGORY_ORDER = ['movie', 'series', 'game', 'book-fiction', 'book-nonfiction'];
 const BASE_TYPES = ['movie', 'series', 'game'];
 
+const STAR_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg>';
+
 function seasonLabel(item) {
   if (!item.seasons) return '';
   return /\d\s*[-–,]\s*\d/.test(item.seasons) ? ` (сезоны ${item.seasons})` : ` (сезон ${item.seasons})`;
@@ -19,7 +21,7 @@ let currentYear = null;
 let currentType = null;
 
 const yearNav = document.getElementById('year-nav');
-const yearNavRow = yearNav.parentElement;
+const yearBar = yearNav.parentElement;
 const yearPrev = document.getElementById('year-prev');
 const yearNext = document.getElementById('year-next');
 const content = document.getElementById('content');
@@ -28,7 +30,7 @@ function updateYearArrows() {
   const max = yearNav.scrollWidth - yearNav.clientWidth;
   yearPrev.disabled = yearNav.scrollLeft <= 1;
   yearNext.disabled = yearNav.scrollLeft >= max - 1;
-  yearNavRow.classList.toggle('no-scroll', max <= 1);
+  yearBar.classList.toggle('no-scroll', max <= 1);
 }
 
 yearPrev.addEventListener('click', () => yearNav.scrollBy({ left: -260, behavior: 'smooth' }));
@@ -43,10 +45,15 @@ function el(tag, className, text) {
   return node;
 }
 
+function clean(v) {
+  return v && v !== 'N/A' ? v : null;
+}
+
 function renderYearNav() {
   yearNav.textContent = '';
   for (const y of allYears) {
-    const btn = el('button', 'year-btn' + (y.year === currentYear ? ' active' : ''), String(y.year));
+    const btn = el('button', 'yearbtn', String(y.year));
+    btn.setAttribute('aria-pressed', String(y.year === currentYear));
     btn.addEventListener('click', () => {
       currentYear = y.year;
       renderYearNav();
@@ -61,52 +68,51 @@ function renderYearNav() {
 function itemCard(item, index) {
   const rank = index + 1;
   const isGame = item.type === 'game';
-  const card = el('article', `card rank-${rank}`);
+  const card = el('article', `rank-card rank-${rank}`);
 
-  card.appendChild(el('div', 'card-rank', String(rank)));
+  card.appendChild(el('span', 'rank-num', String(rank)));
 
   if (item.poster) {
-    const img = el('img', 'card-poster');
+    const img = el('img', 'poster');
     img.src = item.poster;
     img.alt = item.ruTitle || item.title;
     img.loading = 'lazy';
     card.appendChild(img);
   } else {
-    card.appendChild(el('div', 'card-poster-empty', isGame ? '🎮' : '🎬'));
+    card.appendChild(el('div', 'poster poster-empty', isGame ? '🎮' : '🎬'));
   }
 
-  const body = el('div', 'card-body');
-  body.appendChild(el('h3', 'card-title', `${item.ruTitle || item.title}${seasonLabel(item)}`));
-  if (item.ruTitle && item.title !== item.ruTitle) {
-    body.appendChild(el('div', 'card-title-orig', item.title));
+  const info = el('div', 'rank-info');
+  info.appendChild(el('h3', null, `${item.ruTitle || item.title}${seasonLabel(item)}`));
+
+  const origBits = [];
+  if (item.ruTitle && item.title !== item.ruTitle) origBits.push(item.title);
+  if (clean(item.year)) origBits.push(String(item.year));
+  if (!isGame && clean(item.runtime)) origBits.push(item.runtime);
+  if (origBits.length) info.appendChild(el('p', 'orig', origBits.join(' · ')));
+
+  const tags = [];
+  if (clean(item.genre)) tags.push(item.genre);
+  if (!isGame && clean(item.director)) tags.push(`Реж.: ${item.director}`);
+  if (isGame && clean(item.developer)) tags.push(item.developer);
+  if (tags.length) {
+    const meta = el('div', 'rank-meta');
+    for (const t of tags) meta.appendChild(el('span', 'tag', t));
+    info.appendChild(meta);
   }
 
-  const meta = [item.year, isGame ? null : item.runtime].filter((v) => v && v !== 'N/A').join(' · ');
-  if (meta) body.appendChild(el('div', 'card-meta', meta));
-  if (item.genre) body.appendChild(el('div', 'card-meta', item.genre));
-  if (isGame) {
-    if (item.developer) {
-      body.appendChild(el('div', 'card-meta', `Разработчик: ${item.developer}`));
-    }
-  } else if (item.director && item.director !== 'N/A') {
-    body.appendChild(el('div', 'card-meta', `Реж.: ${item.director}`));
-  }
   const plot = item.ruPlot || item.plot;
-  if (plot && plot !== 'N/A') {
-    body.appendChild(el('p', 'card-plot', plot));
-  }
-  card.appendChild(body);
+  if (clean(plot)) info.appendChild(el('p', 'desc', plot));
 
-  if (isGame) {
-    if (item.completed) {
-      const rating = el('div', 'card-rating');
-      rating.appendChild(el('span', 'badge-completed', '✓ Пройдено'));
-      card.appendChild(rating);
-    }
-  } else if (item.imdbRating && item.imdbRating !== 'N/A') {
-    const rating = el('div', 'card-rating');
-    rating.appendChild(el('span', null, `★ ${item.imdbRating}`));
-    card.appendChild(rating);
+  card.appendChild(info);
+
+  if (!isGame && clean(item.imdbRating)) {
+    const score = el('span', 'score');
+    score.innerHTML = STAR_SVG;
+    score.appendChild(document.createTextNode(item.imdbRating));
+    card.appendChild(score);
+  } else if (isGame && item.completed) {
+    card.appendChild(el('span', 'badge-completed', '✓ Пройдено'));
   }
 
   return card;
@@ -115,65 +121,68 @@ function itemCard(item, index) {
 function openModal(item, index) {
   closeModal();
   const rank = index + 1;
+  const isGame = item.type === 'game';
 
   const overlay = el('div', 'modal-overlay');
   const modal = el('div', 'modal');
+  modal.setAttribute('role', 'dialog');
+  modal.setAttribute('aria-modal', 'true');
 
   const closeBtn = el('button', 'modal-close', '✕');
   closeBtn.setAttribute('aria-label', 'Закрыть');
   closeBtn.addEventListener('click', closeModal);
   modal.appendChild(closeBtn);
 
-  const isGame = item.type === 'game';
+  const grid = el('div', 'modal-grid');
 
   if (item.poster) {
-    const img = el('img', 'modal-poster');
+    const img = el('img', 'poster');
     img.src = item.poster;
     img.alt = item.ruTitle || item.title;
-    modal.appendChild(img);
+    grid.appendChild(img);
   } else {
-    modal.appendChild(el('div', 'modal-poster modal-poster-empty', isGame ? '🎮' : '🎬'));
+    grid.appendChild(el('div', 'poster poster-empty', isGame ? '🎮' : '🎬'));
   }
 
-  const body = el('div', 'modal-body');
-  body.appendChild(el('div', `modal-rank rank-${rank}`, `Место ${rank}`));
-  body.appendChild(el('h2', 'modal-title', `${item.ruTitle || item.title}${seasonLabel(item)}`));
+  const body = el('div');
+  body.appendChild(el('p', 'place', `Место ${rank} · ${CATEGORY_TITLES[item.type] || item.type}`));
+  body.appendChild(el('h3', null, `${item.ruTitle || item.title}${seasonLabel(item)}`));
   if (item.ruTitle && item.title !== item.ruTitle) {
-    body.appendChild(el('div', 'modal-orig', item.title));
+    body.appendChild(el('p', 'orig', item.title));
   }
 
-  const yearMeta = [item.year, isGame ? null : item.runtime].filter((v) => v && v !== 'N/A').join(' · ');
-  if (yearMeta) body.appendChild(el('div', 'modal-meta', yearMeta));
-  if (item.genre) body.appendChild(el('div', 'modal-meta', item.genre));
+  const dl = el('dl');
+  const addRow = (label, value) => {
+    if (!clean(value)) return;
+    dl.appendChild(el('dt', null, label));
+    dl.appendChild(el('dd', null, value));
+  };
+  const yearBits = [clean(item.year), isGame ? null : clean(item.runtime)].filter(Boolean).join(' · ');
+  addRow('Год', yearBits);
+  addRow('Жанры', clean(item.genre));
   if (isGame) {
-    if (item.developer) {
-      body.appendChild(el('div', 'modal-meta', `Разработчик: ${item.developer}`));
-    }
+    addRow('Разработчик', clean(item.developer));
   } else {
-    if (item.director && item.director !== 'N/A') {
-      body.appendChild(el('div', 'modal-meta', `Режиссёр: ${item.director}`));
-    }
-    if (item.actors && item.actors !== 'N/A') {
-      body.appendChild(el('div', 'modal-meta', `В ролях: ${item.actors}`));
-    }
+    addRow('Режиссёр', clean(item.director));
+    addRow('В ролях', clean(item.actors));
   }
+  if (dl.childElementCount) body.appendChild(dl);
 
   const plot = item.ruPlot || item.plot;
-  if (plot && plot !== 'N/A') {
-    body.appendChild(el('p', 'modal-plot', plot));
+  if (clean(plot)) body.appendChild(el('p', 'desc', plot));
+
+  if (!isGame && clean(item.imdbRating)) {
+    const scoreBig = el('p', 'score-big');
+    scoreBig.innerHTML = STAR_SVG;
+    scoreBig.appendChild(document.createTextNode(item.imdbRating));
+    scoreBig.appendChild(el('small', null, '· IMDb'));
+    body.appendChild(scoreBig);
+  } else if (isGame && item.completed) {
+    body.appendChild(el('span', 'badge-completed', '✓ Пройдено полностью'));
   }
 
-  if (isGame) {
-    if (item.completed) {
-      const ratingRow = el('div', 'modal-rating');
-      ratingRow.appendChild(el('span', 'badge-completed', '✓ Пройдено полностью'));
-      body.appendChild(ratingRow);
-    }
-  } else if (item.imdbRating && item.imdbRating !== 'N/A') {
-    body.appendChild(el('div', 'modal-rating', `★ ${item.imdbRating} · IMDb`));
-  }
-
-  modal.appendChild(body);
+  grid.appendChild(body);
+  modal.appendChild(grid);
   overlay.appendChild(modal);
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay) closeModal();
@@ -181,6 +190,7 @@ function openModal(item, index) {
   document.addEventListener('keydown', onModalKeydown);
   document.body.appendChild(overlay);
   document.body.style.overflow = 'hidden';
+  closeBtn.focus();
 }
 
 function onModalKeydown(e) {
@@ -203,8 +213,6 @@ function renderYear() {
     return;
   }
 
-  content.appendChild(el('h2', 'year-title', `Итоги ${yearData.year} года`));
-
   const byType = new Map();
   for (const item of yearData.items) {
     if (!byType.has(item.type)) byType.set(item.type, []);
@@ -219,14 +227,12 @@ function renderYear() {
   if (!types.includes(currentType)) currentType = types[0];
   if (!currentType) return;
 
-  const nav = el('nav', 'category-nav');
+  const nav = el('div', 'tabs');
+  nav.setAttribute('role', 'group');
   nav.setAttribute('aria-label', 'Категории');
   for (const type of types) {
-    const btn = el(
-      'button',
-      'category-btn' + (type === currentType ? ' active' : ''),
-      CATEGORY_TITLES[type] || type
-    );
+    const btn = el('button', 'tab', CATEGORY_TITLES[type] || type);
+    btn.setAttribute('aria-pressed', String(type === currentType));
     btn.addEventListener('click', () => {
       if (type === currentType) return;
       currentType = type;
@@ -239,12 +245,12 @@ function renderYear() {
 
   const items = byType.get(currentType) ?? [];
   if (items.length) {
-    const list = el('div', 'list');
+    const list = el('div', 'ranklist');
     items.forEach((item, i) => {
       const card = itemCard(item, i);
-      card.classList.add('card-clickable');
       card.setAttribute('role', 'button');
       card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-haspopup', 'dialog');
       card.addEventListener('click', () => openModal(item, i));
       card.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -256,7 +262,7 @@ function renderYear() {
     });
     content.appendChild(list);
   } else {
-    content.appendChild(el('p', 'category-placeholder', yearData.notes?.[currentType] ?? 'Данные будут добавлены позже'));
+    content.appendChild(el('p', 'note', yearData.notes?.[currentType] ?? 'Данные будут добавлены позже'));
   }
 }
 

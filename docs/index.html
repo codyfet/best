@@ -4,23 +4,40 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Итоги года — список лучшего</title>
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <h1 class="logo">Итоги года</h1>
-      <div class="year-nav-row">
-        <button type="button" class="year-scroll" id="year-prev" aria-label="Прокрутить годы назад">‹</button>
-        <nav class="year-nav" id="year-nav" aria-label="Выбор года"></nav>
-        <button type="button" class="year-scroll" id="year-next" aria-label="Прокрутить годы вперёд">›</button>
+  <header class="topnav">
+    <div class="container topnav-inner">
+      <div class="brand">
+        <span class="logo">Итоги года</span>
+      </div>
+      <div class="yearbar" role="group" aria-label="Выбор года">
+        <button type="button" class="navarrow" id="year-prev" aria-label="Прокрутить годы назад">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="yearbar-scroll" id="year-nav"></div>
+        <button type="button" class="navarrow" id="year-next" aria-label="Прокрутить годы вперёд">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section id="content">
-      <p class="loading">Загрузка…</p>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Итоги года: <em>топ-листы</em> фильмов, сериалов и игр</h1>
+        <p class="lead">Личный рейтинг всего, что я смотрел и во что играл — с оценками IMDb и описаниями.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="content">
+          <p class="loading">Загрузка…</p>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -37,6 +54,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=15"></script>
+  <script src="app.js?v=17"></script>
 </body>
 </html>
