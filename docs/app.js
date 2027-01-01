@@ -288,3 +288,51 @@ async function init() {
 }
 
 init();
+
+const HERO_IMAGES = [
+  'hero/01.jpg',
+  'hero/03.webp',
+  'hero/04.webp',
+  'hero/06.jpg',
+  'hero/11.jpg',
+  'hero/12.jpg',
+  'hero/13.jpg',
+];
+
+function initHeroSlideshow() {
+  const hero = document.querySelector('.hero');
+  if (!hero || HERO_IMAGES.length < 2) return;
+  const layerA = el('div', 'hero-layer');
+  const layerB = el('div', 'hero-layer');
+  hero.prepend(layerA);
+  hero.prepend(layerB);
+  let imageIdx = 0;
+  let loaded = 0;
+  let started = false;
+
+  const start = () => {
+    if (started) return;
+    started = true;
+    layerA.style.backgroundImage = `url('${HERO_IMAGES[0]}')`;
+    layerA.classList.add('visible');
+    setInterval(() => {
+      imageIdx += 1;
+      const from = layerA.classList.contains('visible') ? layerA : layerB;
+      const to = from === layerA ? layerB : layerA;
+      to.style.backgroundImage = `url('${HERO_IMAGES[imageIdx % HERO_IMAGES.length]}')`;
+      to.classList.add('visible');
+      from.classList.remove('visible');
+    }, 4000);
+  };
+
+  for (const src of HERO_IMAGES) {
+    const img = new Image();
+    img.onload = img.onerror = () => {
+      loaded += 1;
+      if (loaded === HERO_IMAGES.length) start();
+    };
+    img.src = src;
+  }
+}
+
+initHeroSlideshow();
