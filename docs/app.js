@@ -290,13 +290,16 @@ async function init() {
 init();
 
 const HERO_IMAGES = [
+  'hero/13.jpg',
   'hero/01.jpg',
   'hero/03.webp',
   'hero/04.webp',
   'hero/06.jpg',
   'hero/11.jpg',
   'hero/12.jpg',
-  'hero/13.jpg',
+  'hero/14.jpg',
+  'hero/15.jpg',
+  'hero/16.png',
 ];
 
 function initHeroSlideshow() {
