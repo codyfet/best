@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Итоги года — список лучшего</title>
-  <link rel="stylesheet" href="styles.css?v=30">
+  <link rel="stylesheet" href="styles.css?v=38">
 </head>
 <body>
   <header class="topnav">
@@ -25,15 +25,14 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <h1>Итоги года: <em>топ-листы</em> фильмов, сериалов и игр</h1>
-        <p class="lead">Личный рейтинг всего, что я смотрел и во что играл — с оценками IMDb и описаниями.</p>
-      </div>
-    </section>
+    <section class="hero" aria-hidden="true"></section>
 
     <section class="section">
       <div class="container">
+        <div class="hero-copy">
+          <h1>Итоги года: <em>топ-листы</em> фильмов, сериалов и игр</h1>
+          <p class="lead">Личный рейтинг всего, что я смотрел и во что играл — с оценками IMDb и описаниями.</p>
+        </div>
         <div id="content">
           <p class="loading">Загрузка…</p>
         </div>
@@ -54,6 +53,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20"></script>
+  <script src="app.js?v=22"></script>
 </body>
 </html>
